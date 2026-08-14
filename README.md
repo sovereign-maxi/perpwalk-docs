@@ -1,6 +1,6 @@
-# PERP WALK Protocol
+# PERP WALK - Protocol
 
-Reference specification for the PERP WALK prediction market protocol.
+Reference specification for the PERP WALK prediction market.
 
 PERP WALK specifies a constant-product AMM for binary-outcome prediction markets, denominated in Monero. Markets are creator-resolved with a community dispute window arbitrated by a 2-of-3 federation of independent guardians. Identity is a six-word keyphrase generated client-side; the keyphrase is the account and there is no email, password, or recovery flow. Reserves are held in 2-of-3 native Monero multisig across three independent guardians, with signed proofs published on a cadence. The reference implementation is Tor-native by default.
 
